@@ -1,38 +1,56 @@
-# <img src="https://github.com/user-attachments/assets/b004dd38-5c24-45a9-9484-6924b823699b" width="100" align="center"> Wilkens Costa
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/capa-celular.svg">
+  <img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/capa.svg" width="100%" alt="Wilkens Costa, analista de TI. Infraestrutura, segurança e automação. Pixel art animada do Wilkens no notebook, com café na mão e um gato siamês ao lado.">
+</picture>
 
+Trabalho com TI no Ceará. Cuido de servidores, redes e segurança, e uso Python e n8n para tirar do caminho o que ainda é feito na mão. Desde 2022 também faço sites e identidade visual como freelancer.
 
-`Analista de TI Infra & Seg. da Informação | Web Developer`
+<p>
+  <a href="https://curriculo-wilkens.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/curriculo-escuro.svg"><img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/curriculo-claro.svg" height="44" alt="Currículo"></picture></a>
+  <a href="https://www.linkedin.com/in/wilkens-costa/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/linkedin-escuro.svg"><img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/linkedin-claro.svg" height="44" alt="LinkedIn"></picture></a>
+  <a href="mailto:wilkens.costa@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/email-escuro.svg"><img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/email-claro.svg" height="44" alt="E-mail"></picture></a>
+  <a href="https://instagram.com/wiiilkens"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/instagram-escuro.svg"><img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/instagram-claro.svg" height="44" alt="Instagram"></picture></a>
+</p>
 
-Me chamo Wilkens Costa, atuo no Ceará, Brasil, e tenho como grande objetivo modernizar operações de TI eliminando processos manuais e gerando impacto real nos negócios.
+## O que eu uso
 
-Trabalho com `Windows Server`, `Active Directory`, `Firewalls`, `Python` e `n8n`, atuando fortemente na gestão de infraestrutura corporativa e desenvolvendo automações para segurança e eficiência.
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/areas-celular-escuro.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/areas-celular-claro.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/areas-escuro.svg">
+  <img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/areas-claro.svg" width="100%" alt="Infraestrutura: Windows Server, Active Directory, GPO e firewalls. Automação: Python, n8n, SQL e Streamlit. Web e design: WordPress, Astro, Next.js e Figma. Estudando agora: LangChain e engenharia de prompts.">
+</picture>
 
-Também possuo atuação prática como freelancer em `UX/UI Design`, `WordPress` e plataformas `SaaS`, o que me permite pensar não apenas na camada de infraestrutura e código, mas também na usabilidade, experiência do usuário e criação de identidades visuais fluidas.
+## Projetos no ar
 
-Atualmente estou focado em evoluir no ecossistema de Inteligência Artificial, explorando `LangChain` e `Engenharia de Prompts` enquanto desenvolvo novos projetos reais.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://draluziarayane.vercel.app"><img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/projeto-rayane.webp" width="100%" alt="Página inicial do site da Dra. Luzia Rayane"></a>
+      <br><b><a href="https://draluziarayane.vercel.app">Dra. Luzia Rayane</a></b><br>
+      Site de cirurgiã-dentista, em Astro. <a href="https://github.com/wilkens-costa/Site-Rayane">Código</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://dga-imobiliaria.vercel.app"><img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/projeto-dga.webp" width="100%" alt="Página inicial do site da DGA Imobiliária"></a>
+      <br><b><a href="https://dga-imobiliaria.vercel.app">DGA Imobiliária</a></b><br>
+      Site institucional, em TypeScript. <a href="https://github.com/wilkens-costa/dga-imobiliaria">Código</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://linkgeralluziarayane.vercel.app"><img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/projeto-link3ray.webp" width="100%" alt="Página de links da Dra. Luzia Rayane no celular"></a>
+      <br><b><a href="https://linkgeralluziarayane.vercel.app">Link3Ray</a></b><br>
+      Página de links para celular, em Next.js. <a href="https://github.com/wilkens-costa/Link3Ray">Código</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://curriculo-wilkens.vercel.app"><img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/projeto-curriculo.webp" width="100%" alt="Página inicial do meu currículo online"></a>
+      <br><b><a href="https://curriculo-wilkens.vercel.app">Meu currículo</a></b><br>
+      Site em HTML, CSS e JavaScript puros. <a href="https://github.com/wilkens-costa/Curriculo_Wilkens">Código</a>
+    </td>
+  </tr>
+</table>
 
-📌 Fique à vontade para explorar meus repositórios e conhecer meu trabalho. Você também pode me encontrar no LinkedIn!
-
-<div align="left">
-  <a href="https://linkedin.com/in/wilkens-costa" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/wilkens-costa?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/MY_REPOS-6e5494?style=for-the-badge&logo=github&logoColor=white" alt="My Repos">
-  </a>
-</div>
-
-<br>
-
----
-
-### 🚇 Linguagens e Tecnologias
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" height="40" alt="Windows Server" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" height="40" alt="WordPress" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="40" alt="Photoshop" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="Figma (UX/UI)" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" height="40" alt="SQL" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/gato-escuro.svg">
+  <img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/gato-claro.svg" width="100%" alt="Um gato siamês passeando">
+</picture>
