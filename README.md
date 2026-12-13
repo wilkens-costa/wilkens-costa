@@ -1,6 +1,8 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/capa-celular.svg">
-  <img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/capa.svg" width="100%" alt="Wilkens Costa, analista de TI. Infraestrutura, segurança e automação. Pixel art animada do Wilkens no notebook, com café na mão e um gato siamês ao lado.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/capa-celular.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/capa-celular-clara.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/capa.svg">
+  <img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/capa-clara.svg" width="100%" alt="Wilkens Costa, analista de TI. Infraestrutura, segurança e automação. Pixel art animada do Wilkens no notebook, com café na mão e um gato siamês ao lado.">
 </picture>
 
 Trabalho com TI no Ceará. Cuido de servidores, redes e segurança, e uso Python e n8n para tirar do caminho o que ainda é feito na mão. Desde 2022 também faço sites e identidade visual como freelancer.
