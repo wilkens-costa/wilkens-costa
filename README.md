@@ -5,7 +5,7 @@
   <img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/capa-clara.svg" width="100%" alt="Wilkens Costa, analista de TI. Infraestrutura, segurança e automação. Pixel art animada do Wilkens no notebook, com café na mão e um gato siamês ao lado.">
 </picture>
 
-Trabalho com TI no Ceará. Cuido de servidores, redes e segurança, e uso Python e n8n para tirar do caminho o que ainda é feito na mão. Desde 2022 também faço sites e identidade visual como freelancer.
+Sou analista de TI na Fama Soluções, no Ceará. Cuido de firewall, VPN, servidores e backup, e uso Python e n8n para tirar do caminho o que ainda é feito na mão. Desde 2022 também faço sites e identidade visual como freelancer.
 
 <p>
   <a href="https://curriculo-wilkens.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/curriculo-escuro.svg"><img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/curriculo-claro.svg" height="44" alt="Currículo"></picture></a>
@@ -14,13 +14,22 @@ Trabalho com TI no Ceará. Cuido de servidores, redes e segurança, e uso Python
   <a href="https://instagram.com/wiiilkens"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/instagram-escuro.svg"><img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/instagram-claro.svg" height="44" alt="Instagram"></picture></a>
 </p>
 
+## Por onde passei
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/trajeto-celular-escuro.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/trajeto-celular-claro.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/trajeto-escuro.svg">
+  <img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/trajeto-claro.svg" width="100%" alt="Fama Soluções, analista de TI, de abril de 2026 até hoje. San Paolo Gelato, assistente de TI, de dezembro de 2024 a dezembro de 2025. Izzi Cobrança, estágio e auxiliar de TI, de junho de 2023 a dezembro de 2024.">
+</picture>
+
 ## O que eu uso
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/areas-celular-escuro.svg">
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/areas-celular-claro.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/areas-escuro.svg">
-  <img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/areas-claro.svg" width="100%" alt="Infraestrutura: Windows Server, Active Directory, GPO e firewalls. Automação: Python, n8n, SQL e Streamlit. Web e design: WordPress, Astro, Next.js e Figma. Estudando agora: LangChain e engenharia de prompts.">
+  <img src="https://raw.githubusercontent.com/wilkens-costa/wilkens-costa/main/assets/areas-claro.svg" width="100%" alt="Infraestrutura: Windows Server, Active Directory e GPO, firewall e VPN, backup e nuvem. Automação: Python, n8n, SQL e Streamlit. Web e design: WordPress, Astro, Next.js e Figma. Estudando agora: LangChain e engenharia de prompts.">
 </picture>
 
 ## Projetos no ar
